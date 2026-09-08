@@ -48,7 +48,7 @@ Meu objetivo é construir uma carreira sólida na área de tecnologia, sempre bu
 ### 📚 Atualmente estudando
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git" alt="Tecnologias em estudo" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github" alt="Tecnologias em estudo" />
 </p>
 
 ### 🔧 Conhecimentos complementares
@@ -75,13 +75,43 @@ Estou constantemente adicionando novas tecnologias ao meu aprendizado conforme a
 
 ---
 
+## 🚀 Projetos
+
+### 🧮 Calculadora em Python
+
+Calculadora feita em **Python**, com menu interativo via terminal e diversas operações matemáticas, desenvolvida para praticar lógica de programação, tratamento de exceções e boas práticas de organização de código.
+
+**Funcionalidades:**
+
+- ➕ Operações básicas: soma, subtração, multiplicação, divisão e resto da divisão
+- 🔢 Operações avançadas: potência, raiz quadrada, fatorial, porcentagem e média entre dois números
+- 🌡️ Conversão de temperatura: Celsius ↔ Fahrenheit
+- 📜 Histórico de cálculos, com opção de visualizar ou limpar os registros feitos
+- ✅ Validação robusta de entrada (aceita números com vírgula ou ponto, rejeita textos e opções inválidas)
+- ⚠️ Tratamento de erros com exceções personalizadas (divisão por zero, raiz de número negativo, fatorial de número negativo, entre outros)
+
+**Tecnologias:** Python (módulo `math`)
+
+🔗 [Repositório no GitHub](https://github.com/henrysoares0723-collab/Calculadora.py)
+
+---
+
 ## 📫 Contato
 
 <p align="left">
   <a href="https://www.linkedin.com/in/henry-soares-897893421/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <a href="mailto:henrysoares0723@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://wa.me/5516991695761" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  </a>
 </p>
+
+📱 **Telefone:** (16) 99169-5761
+📧 **E-mail:** henrysoares0723@gmail.com
 
 ---
 
